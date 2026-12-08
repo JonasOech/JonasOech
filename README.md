@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+Hi
+
 <!--
 **JonasOech/JonasOech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -14,3 +16,5 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+[![My GitHub stats](https://github-stats-extended.vercel.app/api?username=JonasOech)](https://github.com/stats-organization/github-stats-extended)
